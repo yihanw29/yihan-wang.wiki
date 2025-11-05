@@ -3,7 +3,7 @@
 **Occupation:** Gen-Z Designer, TCM Practintioner, Independent Researcher  
 **Known for:** Integrating Traditional Chinese Medicine philosophy with modern industrial design  
 **Website:** [yihanwangdesign.com](https://www.yihanwangdesign.com)  
-**Studio:** [yihanwangdesign →](https://github.com/yihanw29/www.yihanwangdesign.com.wiki.git)
+**Studio:** [yihanwangdesign ](https://github.com/yihanw29/www.yihanwangdesign.com/wiki)
 
 ---
 
