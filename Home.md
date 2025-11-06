@@ -23,7 +23,7 @@ Her practice aims to transform the intangible spirit of TCM into a tangible desi
 ---
 
 ## Motto
-> “Tradition × Future”
+> “Designed Between Worlds”
 
 ---
 
