@@ -12,7 +12,7 @@
 She founded **yihanwangdesign**, an independent studio exploring the intersection of cultural heritage, healthcare innovation, and design minimalism.  
 
 Her work reimagines traditional wisdom through contemporary form, merging Eastern intuition with Western precision.  
-Guided by the principle **“Tradition × Future”**, she creates concepts that connect aesthetics, function, and human wellbeing.
+Guided by the principle **“Designed Between Worlds”**, she creates concepts that connect aesthetics, function, and human wellbeing.
 
 ---
 
